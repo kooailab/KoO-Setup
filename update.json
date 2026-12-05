@@ -1,0 +1,14 @@
+{
+  "schema": "koo-setup-update/1",
+  "version": "2.0.3",
+  "platform": "win_amd64",
+  "release_url": "https://github.com/kooailab/KoO-Setup/releases/tag/v2.0.3",
+  "release_notes": "https://github.com/kooailab/KoO-Setup/releases/tag/v2.0.3",
+  "download_url": "https://github.com/kooailab/KoO-Setup/releases/download/v2.0.3/KoO-Setup-2.0.3-win64.zip",
+  "checksum_url": "https://github.com/kooailab/KoO-Setup/releases/download/v2.0.3/KoO-Setup-2.0.3-win64.zip.sha256",
+  "sha256": "3bb0cdb782721e63662142cf1c1155e258b653db136cf46adc32a092b1383802",
+  "size": 55821835,
+  "installation": "side_by_side",
+  "settings": "per_user_app_data",
+  "products": []
+}
