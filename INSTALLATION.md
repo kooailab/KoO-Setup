@@ -32,3 +32,7 @@ For application updates choose Settings > Check for KoO Setup updates. Review
 release notes, download and verify the Windows update, then open it when ready.
 It installs beside the previous version and preserves settings in local app data.
 The old version stays available for rollback. Finish installations first.
+
+For Motion Control Quality on a memory-constrained desktop, choose the installed
+Low RAM Mode launch profile. This disables host-memory pinning and retains the
+shipped generation settings. Close other GPU-heavy apps if memory is constrained.
