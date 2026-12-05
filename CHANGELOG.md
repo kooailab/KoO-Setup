@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.0.4 (2026-12-05)
+
+Verify existing model SHA-256 before reuse, including files changed after planning.
+Mismatched files are left untouched and the product is reported incomplete.
+
 ## 2.0.3 (2026-12-05)
 
 KoO Setup 2.0.3 — Windows distribution
